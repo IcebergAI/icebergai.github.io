@@ -15,10 +15,19 @@
   margin: 0 auto;
 }
 
-/* The hero wordmark IS the page title, so suppress the one the theme renders
- * from the front matter — otherwise "IcebergAI" appears twice, stacked. */
+/* The hero wordmark is the visible page title, so hide the <h1> the theme renders
+ * from the front matter. Visually-hidden rather than display:none — the latter
+ * would drop the document's only h1 out of the accessibility tree. */
 .md-typeset h1:first-child {
-  display: none;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* The org hero carries no product name under the wordmark, so the mark can

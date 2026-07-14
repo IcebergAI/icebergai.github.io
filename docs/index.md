@@ -1,5 +1,10 @@
 ---
-title: IcebergAI
+# The theme renders this as both the <title> (as "<title> - IcebergAI") and an <h1>.
+# "IcebergAI" would give a stuttering "IcebergAI - IcebergAI" tab, and omitting it
+# falls back to the filename ("Index"), so use the tagline: it reads well in a tab
+# and as a search result. site.css hides the <h1> visually — the hero wordmark is
+# the visible title — but keeps it in the accessibility tree.
+title: AI-native security tooling
 hide:
   - navigation
   - toc
