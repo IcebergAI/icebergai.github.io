@@ -1,0 +1,8 @@
+# Zensical build output + incremental build cache
+site/
+.cache/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/

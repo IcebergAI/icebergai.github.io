@@ -1,0 +1,87 @@
+# IcebergAI — organization landing page (root of the GitHub Pages site).
+#
+# This repo is the ONLY one that can serve https://icebergai.github.io/ — GitHub
+# serves an org's Pages root exclusively from a repo named <org>.github.io. Every
+# other repo publishes as a *project* site under its own path, e.g.
+# https://icebergai.github.io/IcebergTTX/. So this site is the hub: it links out,
+# it does not host per-project docs.
+#
+# Styled from the shared Iceberg design system, copied from IcebergTTX's site.
+# stylesheets/iceberg.css (tokens + Material mapping) is kept in sync with
+# IcebergTTX/website/docs/stylesheets/iceberg.css; stylesheets/site.css holds
+# only the bits unique to this landing page.
+
+[project]
+site_name = "IcebergAI"
+site_description = "AI-native security tooling. Most of the threat sits below the surface."
+site_author = "IcebergAI"
+site_url = "https://icebergai.github.io/"
+
+repo_url = "https://github.com/IcebergAI"
+repo_name = "IcebergAI"
+
+copyright = """
+Copyright &copy; 2026 IcebergAI
+"""
+
+extra_css = [
+  "stylesheets/fonts.css",
+  "stylesheets/iceberg.css",
+  "stylesheets/site.css",
+]
+
+# Single-page site: a nav would be a one-item list, so index.md hides the
+# sidebars entirely (see its front matter).
+nav = [
+  { "Home" = "index.md" },
+]
+
+# ----------------------------------------------------------------------------
+# Theme
+# ----------------------------------------------------------------------------
+[project.theme]
+name = "material"
+logo = "assets/icebergai-mark.svg"     # light-ink mark, reads on the dark header
+favicon = "assets/favicon.png"
+font = false                           # disable Google Fonts; we self-host (see fonts.css)
+
+features = [
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.top",
+]
+
+# Light / dark toggle mirroring the app's dual theme. primary/accent = "custom"
+# so the actual colours come from the --md-* overrides in iceberg.css.
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/IcebergAI"
+
+# ----------------------------------------------------------------------------
+# Markdown extensions — the subset this landing page actually uses.
+# ----------------------------------------------------------------------------
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.toc]
+permalink = true
+[project.markdown_extensions.pymdownx.emoji]
+emoji_generator = "zensical.extensions.emoji.to_svg"
+emoji_index = "zensical.extensions.emoji.twemoji"
+[project.markdown_extensions.pymdownx.superfences]
