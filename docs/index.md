@@ -78,7 +78,7 @@ one design system.
 
     [:octicons-mark-github-16: Source](https://github.com/IcebergAI/skilldeck)
 
--   :material-monitor-eye: __IcebergEBS__ <span class="pill pill--wip">In development</span>
+-   :material-monitor-eye: __IcebergEBS__ <span class="pill pill--live">Shipping</span>
 
     ---
 
