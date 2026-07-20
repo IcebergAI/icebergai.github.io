@@ -9,6 +9,7 @@ which is this one. Every other repo publishes as a *project* site under its own 
 |------|-------------|
 | <https://icebergai.github.io/> | this repo |
 | <https://icebergai.github.io/IcebergTTX/> | `IcebergAI/IcebergTTX` → `website/` |
+| <https://icebergai.github.io/IcebergEBS/> | `IcebergAI/IcebergEBS` |
 
 So this site is a hub: it links out to each project's own docs. It does not host them.
 

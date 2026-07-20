@@ -78,12 +78,16 @@ one design system.
 
     [:octicons-mark-github-16: Source](https://github.com/IcebergAI/skilldeck)
 
--   :material-monitor-eye: __IcebergEBS__ <span class="pill pill--wip">In development</span>
+-   :material-monitor-eye: __IcebergEBS__ <span class="pill pill--live">Shipping</span>
 
     ---
 
     A monitoring tool for Chromium, Electron, and similar extension surfaces — watching
     for risky or changing extensions before they become an incident.
+
+    [:octicons-arrow-right-24: Documentation](https://icebergai.github.io/IcebergEBS/)
+
+    [:octicons-mark-github-16: Source](https://github.com/IcebergAI/IcebergEBS)
 
 </div>
 
