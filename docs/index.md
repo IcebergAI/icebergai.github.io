@@ -85,6 +85,10 @@ one design system.
     A monitoring tool for Chromium, Electron, and similar extension surfaces — watching
     for risky or changing extensions before they become an incident.
 
+    [:octicons-arrow-right-24: Documentation](https://icebergai.github.io/IcebergEBS/)
+
+    [:octicons-mark-github-16: Source](https://github.com/IcebergAI/IcebergEBS)
+
 </div>
 
 ## Getting involved
