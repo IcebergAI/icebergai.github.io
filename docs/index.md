@@ -69,6 +69,18 @@ one design system.
 
     [:octicons-mark-github-16: Source](https://github.com/IcebergAI/IcebergTTX)
 
+-   :material-package-variant-closed: __IcebergSCA__ <span class="pill pill--wip">In development</span>
+
+    ---
+
+    Supply chain analysis for software projects. Lockfile-first dependency scanning
+    across seven ecosystems, checked against OSV, with a report that never implies a
+    clean result it did not earn.
+
+    [:octicons-arrow-right-24: Documentation](https://icebergai.github.io/IcebergSCA/)
+
+    [:octicons-mark-github-16: Source](https://github.com/IcebergAI/IcebergSCA)
+
 -   :material-puzzle-check: __skilldeck__ <span class="pill pill--live">Shipping</span>
 
     ---

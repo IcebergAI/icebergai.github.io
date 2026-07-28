@@ -70,22 +70,31 @@
   color: var(--accent-ink);
 }
 
-/* Four projects: a fixed 2×2 beats the theme's auto-fit, which packs 3 across
- * and orphans the fourth on its own row. Collapses to 1-up on narrow screens. */
 /* The theme puts the grid on the .grid div and sets the <ul> to display:contents,
  * so the <li>s are the grid items — column rules belong on the div, not the ul.
- * Its default auto-fit packs 3 across and orphans the 4th; a fixed 2×2 is tidier.
- * Collapses to 1-up below 45em. */
+ * Five projects: a fixed 3-across lands 3 + 2, which is tidier than the theme's
+ * auto-fit (it packs 4 on a wide screen and orphans the fifth). The 2-col tier
+ * below it does leave a lone card on the last row; that is unavoidable with an
+ * odd count, and better than three cramped columns at tablet width.
+ * Collapses to 1-up below 45em. Revisit the counts if a sixth project lands. */
 @media screen and (min-width: 45em) {
   .md-typeset .grid.cards.project-cards {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+@media screen and (min-width: 66em) {
+  .md-typeset .grid.cards.project-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 
-/* Shipping projects link out; in-development ones deliberately do not — their
- * repos are private or unborn, and a dead link on the front door is worse than
- * no link. Grid rows already stretch the cards to equal height, so the short
- * link-less cards need no help; they just carry trailing space. */
+/* A card links out to whatever is actually there — docs once the site is
+ * published, source once the repo is public — which is not the same thing as the
+ * status pill: IcebergSCA is in development and links to both. A card with no
+ * links is one with nothing public to point at yet, and a dead link on the front
+ * door is worse than no link. Grid rows already stretch the cards to equal
+ * height, so the short link-less cards need no help; they just carry trailing
+ * space. */
 .md-typeset .grid.cards.project-cards > ul > li > p:last-child {
   margin-bottom: 0;
 }
