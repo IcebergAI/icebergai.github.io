@@ -34,5 +34,7 @@ zensical serve          # http://localhost:8000
 zensical build --clean  # → site/
 ```
 
+Every pull request builds the site with read-only permissions through
+[`.github/workflows/pr-build.yml`](.github/workflows/pr-build.yml).
 Pushes to `main` that touch `docs/`, `zensical.toml`, or the workflow deploy via
 [`.github/workflows/docs.yml`](.github/workflows/docs.yml).
